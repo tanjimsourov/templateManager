@@ -1,0 +1,98 @@
+[
+  {
+    "key": "toidicode-template",
+    "repoUrl": "https://github.com/toidicode/template",
+    "localPath": "references/open-source/toidicode-template",
+    "downloadedAt": "2026-05-20T20:22:39.871Z",
+    "status": "downloaded",
+    "purpose": "Reference only. Convert structure and ideas into original Husmerk TSX; do not ship copied legacy code."
+  },
+  {
+    "key": "learning-zone-website-templates",
+    "repoUrl": "https://github.com/learning-zone/website-templates",
+    "localPath": "references/open-source/learning-zone-website-templates",
+    "downloadedAt": "2026-05-20T20:23:04.491Z",
+    "status": "downloaded",
+    "purpose": "Reference only. Convert structure and ideas into original Husmerk TSX; do not ship copied legacy code."
+  },
+  {
+    "key": "nextmerce-ecommerce-template",
+    "repoUrl": "https://github.com/NextMerce/nextjs-ecommerce-template",
+    "localPath": "references/open-source/nextmerce-ecommerce-template",
+    "downloadedAt": "2026-05-20T20:23:06.201Z",
+    "status": "downloaded",
+    "purpose": "Reference only. Convert structure and ideas into original Husmerk TSX; do not ship copied legacy code."
+  },
+  {
+    "key": "themefisher-medic-bootstrap",
+    "repoUrl": "https://github.com/themefisher/medic-bootstrap",
+    "localPath": "references/open-source/themefisher-medic-bootstrap",
+    "downloadedAt": "2026-05-20T20:23:08.238Z",
+    "status": "downloaded",
+    "purpose": "Reference only. Convert structure and ideas into original Husmerk TSX; do not ship copied legacy code."
+  },
+  {
+    "key": "travel-agency-template",
+    "repoUrl": "https://github.com/NebeyouMusie/Travel-Agency-Website-Template",
+    "localPath": "references/open-source/travel-agency-template",
+    "downloadedAt": "2026-05-20T20:23:09.982Z",
+    "status": "downloaded",
+    "purpose": "Reference only. Convert structure and ideas into original Husmerk TSX; do not ship copied legacy code."
+  },
+  {
+    "key": "themefisher-restaurant-hugo",
+    "repoUrl": "https://github.com/themefisher/restaurant-hugo",
+    "localPath": "references/open-source/themefisher-restaurant-hugo",
+    "downloadedAt": "2026-05-20T20:23:11.811Z",
+    "status": "downloaded",
+    "purpose": "Reference only. Convert structure and ideas into original Husmerk TSX; do not ship copied legacy code."
+  },
+  {
+    "key": "complete-real-estate-web-application",
+    "repoUrl": "https://github.com/Umar-444/Complete-Real-Estate-Web-Application",
+    "localPath": "references/open-source/complete-real-estate-web-application",
+    "downloadedAt": "2026-05-20T20:23:16.184Z",
+    "status": "downloaded",
+    "purpose": "Reference only. Convert structure and ideas into original Husmerk TSX; do not ship copied legacy code."
+  },
+  {
+    "key": "fashion-ecommerce-react",
+    "repoUrl": "https://github.com/Kuzma02/Fashion-eCommerce-Shop-in-React",
+    "localPath": "references/open-source/fashion-ecommerce-react",
+    "downloadedAt": "2026-05-20T20:23:19.676Z",
+    "status": "downloaded",
+    "purpose": "Reference only. Convert structure and ideas into original Husmerk TSX; do not ship copied legacy code."
+  },
+  {
+    "key": "axom-car-dealership",
+    "repoUrl": "https://github.com/MDJAmin/axom-car-dealership-website-html-css-js",
+    "localPath": "references/open-source/axom-car-dealership",
+    "downloadedAt": "2026-05-20T20:23:21.998Z",
+    "status": "downloaded",
+    "purpose": "Reference only. Convert structure and ideas into original Husmerk TSX; do not ship copied legacy code."
+  },
+  {
+    "key": "react-banking-website",
+    "repoUrl": "https://github.com/AnselDany1/react-banking-website",
+    "localPath": "references/open-source/react-banking-website",
+    "downloadedAt": "2026-05-20T20:23:23.271Z",
+    "status": "failed",
+    "purpose": "Reference only. Convert structure and ideas into original Husmerk TSX; do not ship copied legacy code."
+  },
+  {
+    "key": "awesome-landing-pages",
+    "repoUrl": "https://github.com/PaulleDemon/awesome-landing-pages",
+    "localPath": "references/open-source/awesome-landing-pages",
+    "downloadedAt": "2026-05-20T20:23:25.077Z",
+    "status": "downloaded",
+    "purpose": "Reference only. Convert structure and ideas into original Husmerk TSX; do not ship copied legacy code."
+  },
+  {
+    "key": "si-educational-nextjs-free",
+    "repoUrl": "https://github.com/learning-zone/si-educational-nextjs-free",
+    "localPath": "references/open-source/si-educational-nextjs-free",
+    "downloadedAt": "2026-05-20T20:23:26.628Z",
+    "status": "failed",
+    "purpose": "Reference only. Convert structure and ideas into original Husmerk TSX; do not ship copied legacy code."
+  }
+]

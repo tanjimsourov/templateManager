@@ -1,0 +1,32 @@
+{
+  "name": "@husmerk/template-manager",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Professional Husmerk template package for Next.js, TSX, and GrapesJS editor integration.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./config": "./src/config/template-config.ts",
+    "./grapesjs": "./src/integrations/grapesjs.ts",
+    "./frontend": "./src/integrations/frontend.ts",
+    "./templates": "./src/templates/generatedRegistry.ts"
+  },
+  "scripts": {
+    "download:sources": "node ./scripts/download-template-sources.mjs",
+    "convert:legacy": "node ./scripts/convert-legacy-sources.mjs",
+    "generate:templates": "node ./scripts/generate-templates.mjs",
+    "pack:commands": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/pack-commands.ps1",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=19.0.0",
+    "react-dom": ">=19.0.0",
+    "next": ">=16.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "typescript": "^5.9.3"
+  }
+}

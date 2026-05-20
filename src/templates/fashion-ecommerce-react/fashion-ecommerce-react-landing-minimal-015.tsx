@@ -1,0 +1,231 @@
+import { createTemplateVariant } from "../../core/factory";
+import type { HusmerkTemplateDefinition, TemplateEditableElements, TemplateSafePathMetadata } from "../../core/types";
+
+const elements: TemplateEditableElements = {
+  "header": {
+    "logoLabel": "Husmerk",
+    "nav": [
+      {
+        "label": "Templates",
+        "href": "#templates"
+      },
+      {
+        "label": "Features",
+        "href": "#features"
+      },
+      {
+        "label": "Pricing",
+        "href": "#pricing"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ],
+    "action": {
+      "label": "Start building",
+      "href": "https://web-builder.husmerk.com/"
+    }
+  },
+  "hero": {
+    "eyebrow": "Launch-ready landing page",
+    "headline": "Husmerk Landing Minimal Catalog 316",
+    "subhead": "A focused conversion page with proof, benefits, pricing, and strong calls to action. Built for Husmerk so colors, images, fonts, links, and sections can be changed from the editor.",
+    "primaryAction": {
+      "label": "Use this template",
+      "href": "https://web-builder.husmerk.com/"
+    },
+    "secondaryAction": {
+      "label": "Explore sections",
+      "href": "#features"
+    },
+    "image": {
+      "src": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Landing website preview for Husmerk"
+    },
+    "floatingCardTitle": "Landing launch kit",
+    "floatingCardBody": "Hero, benefits, social proof, CTA, and FAQ sections."
+  },
+  "features": {
+    "eyebrow": "Landing",
+    "title": "Turn attention into qualified action",
+    "body": "Conversion flow for a professional Husmerk-branded page that can be adjusted element by element.",
+    "cards": [
+      {
+        "title": "Brand controls",
+        "body": "Edit logo text, brand URL, primary color, header color, footer color, font stack, and radius."
+      },
+      {
+        "title": "Content controls",
+        "body": "Change hero headline, CTA buttons, cards, pricing, testimonials, contact details, and navigation links."
+      },
+      {
+        "title": "Media controls",
+        "body": "Replace hero and gallery images without touching layout code or breaking the canvas."
+      }
+    ]
+  },
+  "showcase": {
+    "eyebrow": "Editable showcase",
+    "title": "Landing visual system",
+    "body": "This minimal catalog template keeps every important element named and configurable.",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1600&q=80",
+        "alt": "Landing editable showcase image 1"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1600&q=80",
+        "alt": "Landing editable showcase image 2"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1600&q=80",
+        "alt": "Landing editable showcase image 3"
+      }
+    ],
+    "metrics": [
+      {
+        "value": "8",
+        "label": "Named sections"
+      },
+      {
+        "value": "40+",
+        "label": "Editable fields"
+      }
+    ]
+  },
+  "pricing": {
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$49",
+        "description": "Good for a fast branded page launch.",
+        "actionLabel": "Choose Starter"
+      },
+      {
+        "name": "Growth",
+        "price": "$149",
+        "description": "Best for full-page campaigns with stronger proof and conversion sections.",
+        "actionLabel": "Choose Growth"
+      },
+      {
+        "name": "Scale",
+        "price": "$399",
+        "description": "Use for premium launches, agencies, and advanced service pages.",
+        "actionLabel": "Choose Scale"
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "We changed the brand, sections, images, and CTA flow without rebuilding the page.",
+      "author": "Husmerk Customer",
+      "role": "Marketing team"
+    },
+    {
+      "quote": "The template started polished and still gave us control over every important element.",
+      "author": "Agency Partner",
+      "role": "Design studio"
+    },
+    {
+      "quote": "It felt like our own brand from the first pass, not a copied third-party theme.",
+      "author": "Founder",
+      "role": "Business owner"
+    }
+  ],
+  "cta": {
+    "title": "Customize this landing template for your own brand",
+    "body": "Change copy, links, colors, media, pricing, testimonials, header, footer, and contact details inside Husmerk.",
+    "action": {
+      "label": "Open Husmerk Builder",
+      "href": "https://web-builder.husmerk.com/"
+    }
+  },
+  "footer": {
+    "brandSummary": "Professional websites, built visually with Husmerk.",
+    "columns": [
+      {
+        "title": "Template",
+        "links": [
+          {
+            "label": "Features",
+            "href": "#features"
+          },
+          {
+            "label": "Showcase",
+            "href": "#templates"
+          },
+          {
+            "label": "Pricing",
+            "href": "#pricing"
+          }
+        ]
+      },
+      {
+        "title": "Brand",
+        "links": [
+          {
+            "label": "Husmerk",
+            "href": "https://web-builder.husmerk.com/"
+          },
+          {
+            "label": "Customize",
+            "href": "#contact"
+          },
+          {
+            "label": "Publish",
+            "href": "https://web-builder.husmerk.com/"
+          }
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          {
+            "label": "support@husmerk.com",
+            "href": "mailto:support@husmerk.com"
+          },
+          {
+            "label": "Website",
+            "href": "https://web-builder.husmerk.com/"
+          }
+        ]
+      }
+    ]
+  }
+};
+
+const safePath: TemplateSafePathMetadata = {
+  sourceUse: "reference-only",
+  codePolicy: "Original Husmerk TSX/render code. Do not copy source repository markup, scripts, or components.",
+  assetPolicy: "Use Husmerk-owned, user-uploaded, generated, or properly licensed replacement media only.",
+  stylePolicy: "Use source repositories only for category research. Rebuild spacing, layout, typography, animation, and visual treatment in Husmerk style."
+};
+
+const template: HusmerkTemplateDefinition = createTemplateVariant({
+  "id": "husmerk-fashion-ecommerce-react-landing-minimal-015",
+  "slug": "fashion-ecommerce-react-landing-minimal-015",
+  "name": "Husmerk Landing Minimal Catalog 316",
+  "category": "landing",
+  "tone": "minimal",
+  "layout": "catalog",
+  "sourceKey": "fashion-ecommerce-react",
+  "sourceName": "Fashion E-commerce Shop in React",
+  "sourceUrl": "https://github.com/Kuzma02/Fashion-eCommerce-Shop-in-React",
+  "licenseLabel": "Reference-only source; do not ship copied code or demo assets.",
+  "index": 316,
+  "palette": {
+    "primary": "#7c3aed",
+    "secondary": "#17112a",
+    "accent": "#06b6d4",
+    "canvas": "#fbf8ff",
+    "surface": "#ffffff",
+    "footer": "#17112a"
+  },
+  "image": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1600&q=80",
+  "industry": "Landing",
+  elements,
+  safePath
+});
+
+export default template;

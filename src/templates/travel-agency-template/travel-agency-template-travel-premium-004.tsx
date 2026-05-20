@@ -1,0 +1,231 @@
+import { createTemplateVariant } from "../../core/factory";
+import type { HusmerkTemplateDefinition, TemplateEditableElements, TemplateSafePathMetadata } from "../../core/types";
+
+const elements: TemplateEditableElements = {
+  "header": {
+    "logoLabel": "Husmerk",
+    "nav": [
+      {
+        "label": "Templates",
+        "href": "#templates"
+      },
+      {
+        "label": "Features",
+        "href": "#features"
+      },
+      {
+        "label": "Pricing",
+        "href": "#pricing"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ],
+    "action": {
+      "label": "Start building",
+      "href": "https://web-builder.husmerk.com/"
+    }
+  },
+  "hero": {
+    "eyebrow": "Travel agency",
+    "headline": "Husmerk Travel Premium Conversion 176",
+    "subhead": "Destination-led sections for packages, tours, experiences, and booking inquiries. Built for Husmerk so colors, images, fonts, links, and sections can be changed from the editor.",
+    "primaryAction": {
+      "label": "Use this template",
+      "href": "https://web-builder.husmerk.com/"
+    },
+    "secondaryAction": {
+      "label": "Explore sections",
+      "href": "#features"
+    },
+    "image": {
+      "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80",
+      "alt": "Travel website preview for Husmerk"
+    },
+    "floatingCardTitle": "Travel launch kit",
+    "floatingCardBody": "Trip packages, itinerary highlights, reviews, and inquiry CTAs."
+  },
+  "features": {
+    "eyebrow": "Travel",
+    "title": "Sell memorable trips with vivid, editable storytelling",
+    "body": "Booking path for a professional Husmerk-branded page that can be adjusted element by element.",
+    "cards": [
+      {
+        "title": "Brand controls",
+        "body": "Edit logo text, brand URL, primary color, header color, footer color, font stack, and radius."
+      },
+      {
+        "title": "Content controls",
+        "body": "Change hero headline, CTA buttons, cards, pricing, testimonials, contact details, and navigation links."
+      },
+      {
+        "title": "Media controls",
+        "body": "Replace hero and gallery images without touching layout code or breaking the canvas."
+      }
+    ]
+  },
+  "showcase": {
+    "eyebrow": "Editable showcase",
+    "title": "Travel visual system",
+    "body": "This premium conversion template keeps every important element named and configurable.",
+    "images": [
+      {
+        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80",
+        "alt": "Travel editable showcase image 1"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80",
+        "alt": "Travel editable showcase image 2"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1600&q=80",
+        "alt": "Travel editable showcase image 3"
+      }
+    ],
+    "metrics": [
+      {
+        "value": "8",
+        "label": "Named sections"
+      },
+      {
+        "value": "40+",
+        "label": "Editable fields"
+      }
+    ]
+  },
+  "pricing": {
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$49",
+        "description": "Good for a fast branded page launch.",
+        "actionLabel": "Choose Starter"
+      },
+      {
+        "name": "Growth",
+        "price": "$149",
+        "description": "Best for full-page campaigns with stronger proof and conversion sections.",
+        "actionLabel": "Choose Growth"
+      },
+      {
+        "name": "Scale",
+        "price": "$399",
+        "description": "Use for premium launches, agencies, and advanced service pages.",
+        "actionLabel": "Choose Scale"
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "We changed the brand, sections, images, and CTA flow without rebuilding the page.",
+      "author": "Husmerk Customer",
+      "role": "Marketing team"
+    },
+    {
+      "quote": "The template started polished and still gave us control over every important element.",
+      "author": "Agency Partner",
+      "role": "Design studio"
+    },
+    {
+      "quote": "It felt like our own brand from the first pass, not a copied third-party theme.",
+      "author": "Founder",
+      "role": "Business owner"
+    }
+  ],
+  "cta": {
+    "title": "Customize this travel template for your own brand",
+    "body": "Change copy, links, colors, media, pricing, testimonials, header, footer, and contact details inside Husmerk.",
+    "action": {
+      "label": "Open Husmerk Builder",
+      "href": "https://web-builder.husmerk.com/"
+    }
+  },
+  "footer": {
+    "brandSummary": "Professional websites, built visually with Husmerk.",
+    "columns": [
+      {
+        "title": "Template",
+        "links": [
+          {
+            "label": "Features",
+            "href": "#features"
+          },
+          {
+            "label": "Showcase",
+            "href": "#templates"
+          },
+          {
+            "label": "Pricing",
+            "href": "#pricing"
+          }
+        ]
+      },
+      {
+        "title": "Brand",
+        "links": [
+          {
+            "label": "Husmerk",
+            "href": "https://web-builder.husmerk.com/"
+          },
+          {
+            "label": "Customize",
+            "href": "#contact"
+          },
+          {
+            "label": "Publish",
+            "href": "https://web-builder.husmerk.com/"
+          }
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          {
+            "label": "support@husmerk.com",
+            "href": "mailto:support@husmerk.com"
+          },
+          {
+            "label": "Website",
+            "href": "https://web-builder.husmerk.com/"
+          }
+        ]
+      }
+    ]
+  }
+};
+
+const safePath: TemplateSafePathMetadata = {
+  sourceUse: "reference-only",
+  codePolicy: "Original Husmerk TSX/render code. Do not copy source repository markup, scripts, or components.",
+  assetPolicy: "Use Husmerk-owned, user-uploaded, generated, or properly licensed replacement media only.",
+  stylePolicy: "Use source repositories only for category research. Rebuild spacing, layout, typography, animation, and visual treatment in Husmerk style."
+};
+
+const template: HusmerkTemplateDefinition = createTemplateVariant({
+  "id": "husmerk-travel-agency-template-travel-premium-004",
+  "slug": "travel-agency-template-travel-premium-004",
+  "name": "Husmerk Travel Premium Conversion 176",
+  "category": "travel",
+  "tone": "premium",
+  "layout": "conversion",
+  "sourceKey": "travel-agency-template",
+  "sourceName": "Travel Agency Website Template",
+  "sourceUrl": "https://github.com/NebeyouMusie/Travel-Agency-Website-Template",
+  "licenseLabel": "Reference-only source; do not ship copied code or demo assets.",
+  "index": 176,
+  "palette": {
+    "primary": "#ca8a04",
+    "secondary": "#1c1917",
+    "accent": "#16a34a",
+    "canvas": "#fffdf5",
+    "surface": "#ffffff",
+    "footer": "#1c1917"
+  },
+  "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80",
+  "industry": "Travel",
+  elements,
+  safePath
+});
+
+export default template;

@@ -1,0 +1,282 @@
+[
+  {
+    "key": "toidicode-template",
+    "repoUrl": "https://github.com/toidicode/template",
+    "localPath": "references/open-source/toidicode-template",
+    "files": {
+      "html": 648,
+      "css": 2268,
+      "js": 2823
+    },
+    "legacyTechnology": {
+      "jqueryFiles": 1829,
+      "bootstrapFiles": 968,
+      "inlineScriptFiles": 616
+    },
+    "detectedSections": [
+      "header",
+      "features",
+      "about",
+      "pricing",
+      "contact",
+      "footer",
+      "hero",
+      "gallery",
+      "services",
+      "testimonial"
+    ],
+    "conversionTarget": "Modern Husmerk TSX template using typed editable elements, CSS variables, responsive grids, and editor-safe HTML/CSS output.",
+    "conversionRule": "Use legacy source to understand sections and behavior, then rewrite as original Husmerk code. Remove jQuery and old plugins; replace interactions with React state, CSS animation, or editor configuration."
+  },
+  {
+    "key": "learning-zone-website-templates",
+    "repoUrl": "https://github.com/learning-zone/website-templates",
+    "localPath": "references/open-source/learning-zone-website-templates",
+    "files": {
+      "html": 528,
+      "css": 2309,
+      "js": 1808
+    },
+    "legacyTechnology": {
+      "jqueryFiles": 1991,
+      "bootstrapFiles": 906,
+      "inlineScriptFiles": 486
+    },
+    "detectedSections": [
+      "header",
+      "about",
+      "services",
+      "contact",
+      "footer",
+      "pricing",
+      "testimonial",
+      "gallery",
+      "hero",
+      "features"
+    ],
+    "conversionTarget": "Modern Husmerk TSX template using typed editable elements, CSS variables, responsive grids, and editor-safe HTML/CSS output.",
+    "conversionRule": "Use legacy source to understand sections and behavior, then rewrite as original Husmerk code. Remove jQuery and old plugins; replace interactions with React state, CSS animation, or editor configuration."
+  },
+  {
+    "key": "nextmerce-ecommerce-template",
+    "repoUrl": "https://github.com/NextMerce/nextjs-ecommerce-template",
+    "localPath": "references/open-source/nextmerce-ecommerce-template",
+    "files": {
+      "html": 0,
+      "css": 3,
+      "js": 119
+    },
+    "legacyTechnology": {
+      "jqueryFiles": 0,
+      "bootstrapFiles": 0,
+      "inlineScriptFiles": 0
+    },
+    "detectedSections": [],
+    "conversionTarget": "Modern Husmerk TSX template using typed editable elements, CSS variables, responsive grids, and editor-safe HTML/CSS output.",
+    "conversionRule": "Use legacy source to understand sections and behavior, then rewrite as original Husmerk code. Remove jQuery and old plugins; replace interactions with React state, CSS animation, or editor configuration."
+  },
+  {
+    "key": "themefisher-medic-bootstrap",
+    "repoUrl": "https://github.com/themefisher/medic-bootstrap",
+    "localPath": "references/open-source/themefisher-medic-bootstrap",
+    "files": {
+      "html": 34,
+      "css": 45,
+      "js": 19
+    },
+    "legacyTechnology": {
+      "jqueryFiles": 33,
+      "bootstrapFiles": 26,
+      "inlineScriptFiles": 10
+    },
+    "detectedSections": [
+      "header",
+      "about",
+      "services",
+      "gallery",
+      "contact",
+      "footer",
+      "hero",
+      "testimonial",
+      "features"
+    ],
+    "conversionTarget": "Modern Husmerk TSX template using typed editable elements, CSS variables, responsive grids, and editor-safe HTML/CSS output.",
+    "conversionRule": "Use legacy source to understand sections and behavior, then rewrite as original Husmerk code. Remove jQuery and old plugins; replace interactions with React state, CSS animation, or editor configuration."
+  },
+  {
+    "key": "travel-agency-template",
+    "repoUrl": "https://github.com/NebeyouMusie/Travel-Agency-Website-Template",
+    "localPath": "references/open-source/travel-agency-template",
+    "files": {
+      "html": 1,
+      "css": 2,
+      "js": 65
+    },
+    "legacyTechnology": {
+      "jqueryFiles": 0,
+      "bootstrapFiles": 0,
+      "inlineScriptFiles": 1
+    },
+    "detectedSections": [],
+    "conversionTarget": "Modern Husmerk TSX template using typed editable elements, CSS variables, responsive grids, and editor-safe HTML/CSS output.",
+    "conversionRule": "Use legacy source to understand sections and behavior, then rewrite as original Husmerk code. Remove jQuery and old plugins; replace interactions with React state, CSS animation, or editor configuration."
+  },
+  {
+    "key": "themefisher-restaurant-hugo",
+    "repoUrl": "https://github.com/themefisher/restaurant-hugo",
+    "localPath": "references/open-source/themefisher-restaurant-hugo",
+    "files": {
+      "html": 16,
+      "css": 7,
+      "js": 8
+    },
+    "legacyTechnology": {
+      "jqueryFiles": 6,
+      "bootstrapFiles": 3,
+      "inlineScriptFiles": 2
+    },
+    "detectedSections": [
+      "header",
+      "hero",
+      "about",
+      "gallery",
+      "contact",
+      "pricing",
+      "footer"
+    ],
+    "conversionTarget": "Modern Husmerk TSX template using typed editable elements, CSS variables, responsive grids, and editor-safe HTML/CSS output.",
+    "conversionRule": "Use legacy source to understand sections and behavior, then rewrite as original Husmerk code. Remove jQuery and old plugins; replace interactions with React state, CSS animation, or editor configuration."
+  },
+  {
+    "key": "complete-real-estate-web-application",
+    "repoUrl": "https://github.com/Umar-444/Complete-Real-Estate-Web-Application",
+    "localPath": "references/open-source/complete-real-estate-web-application",
+    "files": {
+      "html": 1,
+      "css": 16,
+      "js": 24
+    },
+    "legacyTechnology": {
+      "jqueryFiles": 18,
+      "bootstrapFiles": 6,
+      "inlineScriptFiles": 0
+    },
+    "detectedSections": [
+      "hero",
+      "features",
+      "gallery",
+      "contact",
+      "footer"
+    ],
+    "conversionTarget": "Modern Husmerk TSX template using typed editable elements, CSS variables, responsive grids, and editor-safe HTML/CSS output.",
+    "conversionRule": "Use legacy source to understand sections and behavior, then rewrite as original Husmerk code. Remove jQuery and old plugins; replace interactions with React state, CSS animation, or editor configuration."
+  },
+  {
+    "key": "fashion-ecommerce-react",
+    "repoUrl": "https://github.com/Kuzma02/Fashion-eCommerce-Shop-in-React",
+    "localPath": "references/open-source/fashion-ecommerce-react",
+    "files": {
+      "html": 1,
+      "css": 1,
+      "js": 59
+    },
+    "legacyTechnology": {
+      "jqueryFiles": 0,
+      "bootstrapFiles": 0,
+      "inlineScriptFiles": 1
+    },
+    "detectedSections": [],
+    "conversionTarget": "Modern Husmerk TSX template using typed editable elements, CSS variables, responsive grids, and editor-safe HTML/CSS output.",
+    "conversionRule": "Use legacy source to understand sections and behavior, then rewrite as original Husmerk code. Remove jQuery and old plugins; replace interactions with React state, CSS animation, or editor configuration."
+  },
+  {
+    "key": "axom-car-dealership",
+    "repoUrl": "https://github.com/MDJAmin/axom-car-dealership-website-html-css-js",
+    "localPath": "references/open-source/axom-car-dealership",
+    "files": {
+      "html": 4,
+      "css": 4,
+      "js": 4
+    },
+    "legacyTechnology": {
+      "jqueryFiles": 0,
+      "bootstrapFiles": 0,
+      "inlineScriptFiles": 4
+    },
+    "detectedSections": [
+      "header",
+      "about",
+      "contact",
+      "footer",
+      "features",
+      "services",
+      "testimonial"
+    ],
+    "conversionTarget": "Modern Husmerk TSX template using typed editable elements, CSS variables, responsive grids, and editor-safe HTML/CSS output.",
+    "conversionRule": "Use legacy source to understand sections and behavior, then rewrite as original Husmerk code. Remove jQuery and old plugins; replace interactions with React state, CSS animation, or editor configuration."
+  },
+  {
+    "key": "react-banking-website",
+    "repoUrl": "https://github.com/AnselDany1/react-banking-website",
+    "localPath": "references/open-source/react-banking-website",
+    "files": {
+      "html": 0,
+      "css": 0,
+      "js": 0
+    },
+    "legacyTechnology": {
+      "jqueryFiles": 0,
+      "bootstrapFiles": 0,
+      "inlineScriptFiles": 0
+    },
+    "detectedSections": [],
+    "conversionTarget": "Modern Husmerk TSX template using typed editable elements, CSS variables, responsive grids, and editor-safe HTML/CSS output.",
+    "conversionRule": "Use legacy source to understand sections and behavior, then rewrite as original Husmerk code. Remove jQuery and old plugins; replace interactions with React state, CSS animation, or editor configuration."
+  },
+  {
+    "key": "awesome-landing-pages",
+    "repoUrl": "https://github.com/PaulleDemon/awesome-landing-pages",
+    "localPath": "references/open-source/awesome-landing-pages",
+    "files": {
+      "html": 23,
+      "css": 68,
+      "js": 54
+    },
+    "legacyTechnology": {
+      "jqueryFiles": 0,
+      "bootstrapFiles": 22,
+      "inlineScriptFiles": 21
+    },
+    "detectedSections": [
+      "header",
+      "hero",
+      "features",
+      "about",
+      "pricing",
+      "testimonial",
+      "contact",
+      "footer",
+      "services"
+    ],
+    "conversionTarget": "Modern Husmerk TSX template using typed editable elements, CSS variables, responsive grids, and editor-safe HTML/CSS output.",
+    "conversionRule": "Use legacy source to understand sections and behavior, then rewrite as original Husmerk code. Remove jQuery and old plugins; replace interactions with React state, CSS animation, or editor configuration."
+  },
+  {
+    "key": "si-educational-nextjs-free",
+    "repoUrl": "https://github.com/learning-zone/si-educational-nextjs-free",
+    "localPath": "references/open-source/si-educational-nextjs-free",
+    "files": {
+      "html": 0,
+      "css": 0,
+      "js": 0
+    },
+    "legacyTechnology": {
+      "jqueryFiles": 0,
+      "bootstrapFiles": 0,
+      "inlineScriptFiles": 0
+    },
+    "detectedSections": [],
+    "conversionTarget": "Modern Husmerk TSX template using typed editable elements, CSS variables, responsive grids, and editor-safe HTML/CSS output.",
+    "conversionRule": "Use legacy source to understand sections and behavior, then rewrite as original Husmerk code. Remove jQuery and old plugins; replace interactions with React state, CSS animation, or editor configuration."
+  }
+]
